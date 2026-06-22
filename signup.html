@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <meta name="description" content="Billetera Virtual, fácil acceso, fácil de usar">
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="logo" type="img/png" href="/Img/favicon.ico">
+    <script type="text/javascript" src="/JS/validation.js" defer></script>  
+    <title>AlkaWallet</title>
+</head>
+<body id="body-signup">
+    <div class="wrapper">
+        <div>
+            <p class="advertencia">Este es un ambiente de prueba, las credenciales no se guardarán. <br> Por favor dirigirse a "Login" y utilizar las credenciales allí señaladas</p>
+        </div>
+            <img src="/Img/AlkaWallet_logo.png" alt="AlkaWallet logo">
+        <h1 id="signUp">Inscríbete</h1>
+        <p id="error-message"></p>
+        <form id="form">
+            <div>
+                <label for="firstname-input">
+                <img src="/Img/icons/person.svg" alt="person">
+                </label>
+                <input type="text" name="firstname" id="firstname-input" placeholder="Primer Nombre">
+            </div>
+            <div>
+                <label for="email-input">
+                    <img src="/Img/icons/mail.svg" alt="mail">
+                </label>
+                <input type="email" name="email" id="email-input" placeholder="Correo Electrónico">
+            </div>
+            <div>
+                <label for="password-input">
+                    <img src="/Img/icons/lock.svg" alt="lock">
+                </label>
+                <input type="password" name="password" id="password-input" placeholder="Contraseña">
+            </div>
+            <div>
+                <label for="repeat-password-input">
+                    <img src="/Img/icons/lock.svg" alt="lock">
+                </label>
+                <input type="password" name="repeat-password" id="repeat-password-input" placeholder="Repetir contraseña">
+            </div>
+            <div>
+                <button type="submit" method="POST">Enviar</button>
+            </div>
+        </form>
+        <p>¿Ya tienes una cuenta? <a href="/login.html">Login</a></p>
+    </div>
+</body>
+</body>
+</html>
