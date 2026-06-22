@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Billetera Virtual, fácil acceso, fácil de usar">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alka Wallet</title>
+    <link rel="stylesheet" href="/CSS/main.css">    
+</head>
+<body>
+    <nav>
+        <ul class="nav-sidebar" id="nav-sidebar">
+            <li class="ul-li-logo"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></li>
+            <li class="ul-li-ejecutivo"><a href="#"> Tu ejecutivo</a></li>
+            <li class="ul-li-consultas"><a href="#">Consultas</a></li>
+            <li class="ul-li-transacciones"><a href="#">Tus Beneficios</a></li>
+            <li class="ul-lo-logout"><a href="">Logout</a></li>
+        </ul>
+        <ul class="nav-ul">
+            <li class="ul-li-logo"><img src="/Img/AlkaWallet_logo.png" alt="AlkaWallet"></li>
+            <li class="ul-li-ejecutivo"><a href="#"> Tu ejecutivo</a></li>
+            <li class="ul-li-consultas"><a href="#">Consultas</a></li>
+            <li class="ul-li-transacciones"><a href="#">Tus Beneficios</a></li>
+            <li class="ul-lo-logout"><a href="/index.html">Logout</a></li>
+            <a href="" class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a>
+        </ul>
+    </nav>
+    <aside class="sidebar" id="sidebar">
+        <ul>
+            <li>
+                <button class="logo" onclick="toggleSidebar()" id="toggle-in">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m298-262-56-56 121-122H80v-80h283L242-642l56-56 218 218-218 218Zm222-18v-80h360v80H520Zm0-320v-80h360v80H520Zm120 160v-80h240v80H640Z"/></svg>
+                </button>
+            </li>
+                <li>
+                    <a href="menu.html" class="active"> 
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M336-120q-91 0-153.5-62.5T120-336q0-38 13-74t37-65l142-171-97-194h530l-97 194 142 171q24 29 37 65t13 74q0 91-63 153.5T624-120H336Zm144-200q-33 0-56.5-23.5T400-400q0-33 23.5-56.5T480-480q33 0 56.5 23.5T560-400q0 33-23.5 56.5T480-320Zm-95-360h190l40-80H345l40 80Zm-49 480h288q57 0 96.5-39.5T760-336q0-24-8.5-46.5T728-423L581-600H380L232-424q-15 18-23.5 41t-8.5 47q0 57 39.5 96.5T336-200Z"/></svg>
+                <span>Tu balance</span></a></li>
+            <li><a href="/transactions.html">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M668.5-531.5Q680-543 680-560t-11.5-28.5Q657-600 640-600t-28.5 11.5Q600-577 600-560t11.5 28.5Q623-520 640-520t28.5-11.5ZM320-600h200v-80H320v80ZM180-120q-34-114-67-227.5T80-580q0-92 64-156t156-64h200q29-38 70.5-59t89.5-21q25 0 42.5 17.5T720-820q0 6-1.5 12t-3.5 11q-4 11-7.5 22.5T702-751l91 91h87v279l-113 37-67 224H480v-80h-80v80H180Zm60-80h80v-80h240v80h80l62-206 98-33v-141h-40L620-720q0-20 2.5-38.5T630-796q-29 8-51 27.5T547-720H300q-58 0-99 41t-41 99q0 98 27 191.5T240-200Zm240-298Z"/></svg>
+                <span>Transacciones</span></a></li>
+            <li><a href="sendmoney.html">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M600-320h120q17 0 28.5-11.5T760-360v-240q0-17-11.5-28.5T720-640H600q-17 0-28.5 11.5T560-600v240q0 17 11.5 28.5T600-320Zm40-80v-160h40v160h-40Zm-280 80h120q17 0 28.5-11.5T520-360v-240q0-17-11.5-28.5T480-640H360q-17 0-28.5 11.5T320-600v240q0 17 11.5 28.5T360-320Zm40-80v-160h40v160h-40Zm-200 80h80v-320h-80v320ZM80-160v-640h800v640H80Zm80-560v480-480Zm0 480h640v-480H160v480Z"/></svg>   
+                <span>Enviar Dinero</span></a></li>
+            <li><a href="deposit.html"> 
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M600-800H360v280h240v-280Zm200 0H680v280h120v-280ZM575-440H320v240h222q21 0 40.5-7t35.5-21l166-137q-8-8-18-12t-21-6q-17-3-33 1t-30 15l-108 87H400v-80h146l44-36q5-3 7.5-8t2.5-11q0-10-7.5-17.5T575-440Zm-335 0h-80v280h80v-280Zm40 0v-360q0-33 23.5-56.5T360-880h440q33 0 56.5 23.5T880-800v280q0 33-23.5 56.5T800-440H280ZM240-80h-80q-33 0-56.5-23.5T80-160v-280q0-33 23.5-56.5T160-520h415q85 0 164 29t127 98l27 41-223 186q-27 23-60 34.5T542-120H309q-11 18-29 29t-40 11Z"/></svg>
+                <span>Depositar</span></a></li>
+        </ul>
+
+    </aside>
+    <main>
+<div id="dashboard">
+    <div class="metrics-grid">
+        <div class="metric-card">
+        <span class="metric-label">Saldo total</span>
+        <span class="metric-value" data-value="4280500">$4.280.500</span>
+        <span class="metric-sub up">↑ +2.4% este mes</span>
+        </div>
+        <div class="metric-card">
+        <span class="metric-label">Ingresos</span>
+        <span class="metric-value" data-value="1850000">$1.850.000</span>
+        <span class="metric-sub">Junio 2026</span>
+        </div>
+        <div class="metric-card">
+        <span class="metric-label">Gastos</span>
+        <span class="metric-value" data-value="632400">$632.400</span>
+        <span class="metric-sub down">↑ +8% vs mayo</span>
+        </div>
+        <div class="metric-card">
+        <span class="metric-label">Ahorros</span>
+        <span class="metric-value" data-value="980000">$980.000</span>
+        <span class="metric-sub">Meta: $1.500.000</span>
+        </div>
+    </div>
+
+</div>
+    </main>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>   
+<script type="text/javascript" src="/JS/main.js" defer></script>
+</body>
+</html>
