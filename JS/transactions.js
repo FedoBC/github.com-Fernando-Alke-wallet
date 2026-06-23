@@ -80,8 +80,8 @@ $(document).ready(function () {
             $("#cf-error").text("Completa todos los campos.");
             return;
         }
-        if (contacts.length >= 10) {
-            $("#cf-error").text("Límite de 10 contactos alcanzado.");
+        if (contacts.length >= 15) {
+            $("#cf-error").text("Límite de 15 contactos alcanzado.");
             return;
         }
 
